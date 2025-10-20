@@ -37,9 +37,6 @@ export function Navigation() {
             <a href="#projects" className="text-sm font-mono hover:text-primary transition-colors">
               PROJECTS
             </a>
-            <a href="#contact" className="text-sm font-mono hover:text-primary transition-colors">
-              CONTACT
-            </a>
           </div>
 
           <div className="flex items-center gap-4">
